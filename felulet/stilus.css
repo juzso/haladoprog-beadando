@@ -1,0 +1,83 @@
+.gradio-container .main { max-width: none !important; }
+.gradio-container main.contain { max-width: 960px; margin-left: auto !important; margin-right: auto !important; width: 100%; }
+.html-container { padding: 0 !important; }
+footer { display: none !important; }
+
+/* ---------- fejléc ---------- */
+.jp-fejlec {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: 1.8rem 2rem;
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(0, 229, 200, .25), transparent 45%),
+        linear-gradient(135deg, #2b1d6b 0%, #4b2fd1 55%, #7c5cff 100%);
+    box-shadow: 0 18px 40px rgba(76, 47, 209, .35);
+}
+.jp-fejlec h1 { margin: 0 !important; font-size: 2.2rem !important; font-weight: 700; color: #fff !important; letter-spacing: -.5px; }
+.jp-fejlec p  { margin: .35rem 0 0 !important; color: #dcd6ff !important; font-size: 1rem; }
+.jp-pajzs { font-size: 4rem; filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }
+
+/* ---------- kártyák ---------- */
+.jp-kartya {
+    background: #171a30;
+    border: 1px solid #262a4a;
+    border-radius: 18px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: .9rem;
+}
+.jp-kartya h4 { margin: 0 0 .7rem !important; font-size: .78rem !important; letter-spacing: 1.5px;
+                text-transform: uppercase; color: #8d90b8 !important; font-weight: 600; }
+.jp-kartya h4.jp-kozcim { margin-top: 1.3rem !important; }
+
+.jp-ures { display: flex; align-items: center; gap: 1rem; color: #9a9dc4; }
+.jp-ures-ikon { font-size: 2rem; }
+
+/* ---------- erősségmérő ---------- */
+.jp-szint { font-size: 2.4rem; font-weight: 700; line-height: 1.1; margin-bottom: .3rem; }
+.jp-alszoveg { color: #9a9dc4; font-size: .93rem; }
+.jp-mero { display: flex; gap: 6px; margin-top: 1rem; }
+.jp-mero span { flex: 1; height: 10px; border-radius: 6px; background: #262a4a; }
+.jp-mero span.be.sz0 { background: #ff4d6d; box-shadow: 0 0 12px rgba(255,77,109,.6); }
+.jp-mero span.be.sz1 { background: #ffb020; box-shadow: 0 0 12px rgba(255,176,32,.6); }
+.jp-mero span.be.sz2 { background: #00e5a0; box-shadow: 0 0 12px rgba(0,229,160,.6); }
+.sz0-szin { color: #ff4d6d; } .sz1-szin { color: #ffb020; } .sz2-szin { color: #00e5a0; }
+
+/* ---------- mutatók ---------- */
+.jp-mutatok { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+.jp-mutato { background: #11142a; border: 1px solid #262a4a; border-radius: 14px; padding: .8rem 1rem; }
+.jp-mutato .ertek { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 1.55rem; color: #fff; }
+.jp-mutato .cimke { font-size: .78rem; color: #8d90b8; }
+
+/* ---------- valószínűség-sáv ---------- */
+.jp-sav { display: flex; height: 14px; border-radius: 8px; overflow: hidden; }
+.jp-sav div:nth-child(1) { background: #ff4d6d; }
+.jp-sav div:nth-child(2) { background: #ffb020; }
+.jp-sav div:nth-child(3) { background: #00e5a0; }
+.jp-jelmagyarazat { display: flex; justify-content: space-between; font-size: .78rem;
+                    color: #8d90b8; margin-top: .35rem; }
+
+/* ---------- gyengeség-címkék ---------- */
+.jp-cimkek { display: flex; flex-wrap: wrap; gap: .45rem; }
+.jp-cimke { padding: .35rem .75rem; border-radius: 999px; font-size: .85rem;
+            background: rgba(255,176,32,.12); color: #ffcf7a; border: 1px solid rgba(255,176,32,.3); }
+.jp-cimke.kritikus { background: rgba(255,77,109,.14); color: #ff8fa3; border-color: rgba(255,77,109,.4); }
+.jp-cimke.rendben  { background: rgba(0,229,160,.12); color: #6ff3c7; border-color: rgba(0,229,160,.35); }
+
+.jp-szabaly { border-left: 4px solid #ff4d6d; background: rgba(255,77,109,.08);
+              padding: .7rem 1rem; border-radius: 0 12px 12px 0; margin-top: .6rem; font-size: .92rem; }
+
+/* ---------- oldalsáv ---------- */
+.jp-allapot { display: flex; align-items: center; gap: .45rem; font-size: .88rem; padding: .2rem 0; }
+.jp-pont { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+/* ---------- AI-panel ---------- */
+.jp-ai { border: 1px solid #3b3f6b !important; border-radius: 18px !important; background: #141733 !important; }
+.jp-javaslat textarea, .jp-javaslat input {
+    font-family: 'JetBrains Mono', ui-monospace, monospace !important;
+    font-size: 1.3rem !important; color: #00e5c8 !important; text-align: center;
+}
+
+@media (max-width: 640px) {
+    .jp-mutatok { grid-template-columns: 1fr; }
+    .jp-pajzs { display: none; }
+}
