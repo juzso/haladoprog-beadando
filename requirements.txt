@@ -1,0 +1,8 @@
+gradio>=6.0
+catboost>=1.2
+scikit-learn>=1.5
+pandas>=2.0
+numpy
+requests
+zxcvbn
+pytest
