@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+catboost_info/
+.gradio/
+flagged/
+adat/visszajelzesek.csv
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
