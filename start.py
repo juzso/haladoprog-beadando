@@ -156,4 +156,4 @@ def felulet() -> gr.Blocks:
 
 if __name__ == "__main__":
     felulet().launch(theme=TEMA, css_paths=STILUS, js=SOTET_MOD, inbrowser=True,
-                     server_port=int(os.environ.get("JELSZOPAJZS_PORT", 7860)))
+                     server_port=int(os.environ.get("JELSZOPAJZS_PORT", 7800)))
